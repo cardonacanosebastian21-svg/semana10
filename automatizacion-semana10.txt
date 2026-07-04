@@ -1,0 +1,5 @@
+Evento que activa el flujo: Envío de un nuevo formulario de reporte en la plataforma.
+
+Mensaje enviado a Telegram: "Nueva alerta: Se ha registrado una incidencia en la plataforma. Por favor, consultar el panel de gestión para verificar los detalles."
+
+Información que NO debe enviarse (seguridad): Nombres completos de ciudadanos, números de documento de identidad, direcciones exactas de residencia, números de teléfono personal, correos electrónicos privados o claves de acceso.

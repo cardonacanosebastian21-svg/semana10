@@ -1,0 +1,7 @@
+Como ciudadano, quiero registrar una incidencia técnica en la plataforma para dejar evidencia del caso.
+
+Como coordinador, quiero recibir una alerta automática en Telegram al registrarse un nuevo reporte para revisarlo de inmediato.
+
+Como miembro del equipo, quiero consultar la lista de reportes abiertos para hacer seguimiento al estado de cada uno.
+
+Como ciudadano, quiero recibir una confirmación de recepción al enviar mi reporte para saber que fue recibido correctamente.

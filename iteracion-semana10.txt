@@ -1,0 +1,13 @@
+¿Qué 2 tareas del backlog harías primero?
+La tarea 1 (registrar incidencia) y la tarea 2 (notificación por Telegram).
+
+¿Por qué son las más importantes?
+Porque forman el flujo básico de funcionamiento: sin el registro, no hay datos, y sin la notificación, el equipo no se entera de que hay trabajo pendiente. Es el MVP (Producto Mínimo Viable) del sistema.
+
+Definición de terminado (DoD):
+
+Funciona correctamente en el entorno de pruebas.
+
+El código ha sido probado y no presenta errores críticos.
+
+Quedó registrado en el historial de Git (commit).
